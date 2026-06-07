@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Mueez,Saim_WebAccessor selecting items",
+  "version": "1.0",
+  "description": "Accessibility Scanner for Web Pages",
+
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+
+  "action": {
+    "default_popup": "index.html"
+  }
+}
